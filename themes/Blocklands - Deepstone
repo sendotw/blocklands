@@ -1,0 +1,24 @@
+# Blocklands - Deepstone · mossy slate, red ore and torchlight
+background = #191F1B
+foreground = #E8E7D2
+cursor-color = #A8DC72
+cursor-text = #192417
+selection-background = #466137
+selection-foreground = #F7F3DC
+
+palette = 0=#121713
+palette = 1=#E78378
+palette = 2=#91C66B
+palette = 3=#D8AE62
+palette = 4=#86AFE2
+palette = 5=#C19AD8
+palette = 6=#72C8C1
+palette = 7=#CDCBB5
+palette = 8=#889581
+palette = 9=#FFA294
+palette = 10=#B8E68A
+palette = 11=#FFD78E
+palette = 12=#AACFFF
+palette = 13=#E1B1F0
+palette = 14=#9CE7DC
+palette = 15=#F7F3DC

@@ -1,0 +1,24 @@
+# Blocklands - Grassland · warm daylight, moss and mineral pigments
+background = #F5EFDE
+foreground = #263321
+cursor-color = #386918
+cursor-text = #FFF8E8
+selection-background = #CEE6A7
+selection-foreground = #203219
+
+palette = 0=#263321
+palette = 1=#982F39
+palette = 2=#37651B
+palette = 3=#79500C
+palette = 4=#305C8A
+palette = 5=#78457F
+palette = 6=#1E6264
+palette = 7=#525A49
+palette = 8=#626A58
+palette = 9=#AC352B
+palette = 10=#427021
+palette = 11=#88601A
+palette = 12=#35689D
+palette = 13=#87478A
+palette = 14=#246E70
+palette = 15=#FFF9E9

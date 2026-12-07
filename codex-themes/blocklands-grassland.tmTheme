@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+  <key>name</key><string>Blocklands - Grassland</string>
+  <key>settings</key>
+  <array>
+  <dict><key>settings</key><dict>
+    <key>background</key><string>#F5EFDE</string>
+    <key>foreground</key><string>#263321</string>
+    <key>selection</key><string>#CEE6A7</string>
+    <key>caret</key><string>#386918</string>
+  </dict></dict>
+  <dict>
+    <key>name</key><string>Comments</string>
+    <key>scope</key><string>comment</string>
+    <key>settings</key><dict><key>foreground</key><string>#495A43</string></dict>
+  </dict>
+  <dict>
+    <key>name</key><string>Keywords and storage</string>
+    <key>scope</key><string>keyword, storage</string>
+    <key>settings</key><dict><key>foreground</key><string>#754078</string></dict>
+  </dict>
+  <dict>
+    <key>name</key><string>Functions</string>
+    <key>scope</key><string>entity.name.function, support.function</string>
+    <key>settings</key><dict><key>foreground</key><string>#305C8A</string></dict>
+  </dict>
+  <dict>
+    <key>name</key><string>Strings</string>
+    <key>scope</key><string>string</string>
+    <key>settings</key><dict><key>foreground</key><string>#37651B</string></dict>
+  </dict>
+  <dict>
+    <key>name</key><string>Numbers and constants</string>
+    <key>scope</key><string>constant, support.constant</string>
+    <key>settings</key><dict><key>foreground</key><string>#79500C</string></dict>
+  </dict>
+  <dict>
+    <key>name</key><string>Types and tags</string>
+    <key>scope</key><string>entity.name.type, entity.name.class, entity.name.tag, support.type, support.class</string>
+    <key>settings</key><dict><key>foreground</key><string>#1E6264</string></dict>
+  </dict>
+  <dict>
+    <key>name</key><string>Invalid</string>
+    <key>scope</key><string>invalid</string>
+    <key>settings</key><dict><key>foreground</key><string>#982F39</string></dict>
+  </dict>
+  <dict>
+    <key>scope</key><string>markup.inserted</string>
+    <key>settings</key><dict><key>background</key><string>#DCEAC8</string></dict>
+  </dict>
+  <dict>
+    <key>scope</key><string>markup.deleted</string>
+    <key>settings</key><dict><key>background</key><string>#F4DBD2</string></dict>
+  </dict>
+  </array>
+</dict>
+</plist>
